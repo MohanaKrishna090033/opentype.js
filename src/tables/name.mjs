@@ -690,7 +690,7 @@ function parseNameTable(data, start, ltag) {
 function reverseDict(dict) {
     const result = {};
     for (let key in dict) {
-        result[dict[key]] = parseInt(key);
+        result[dict[key]] = Number.parseInt(key);
     }
 
     return result;
