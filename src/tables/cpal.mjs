@@ -159,7 +159,7 @@ function hslToRGB(hsla) {
 }
 
 function bgraToRaw(color) {
-    return parseInt(`0x${toHex(color.b)}${toHex(color.g)}${toHex(color.r)}${toHex(color.a * 255)}`, 16);
+    return Number.parseInt(`0x${toHex(color.b)}${toHex(color.g)}${toHex(color.r)}${toHex(color.a * 255)}`, 16);
 }
 
 function parseColor(color, targetFormat = 'hexa') {
