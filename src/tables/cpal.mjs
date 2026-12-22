@@ -94,7 +94,7 @@ function getPaletteColor(font, index, palette = 0, colorFormat = 'hexa') {
 }
 
 function toHex(d) {
-    return ('0' + parseInt(d).toString(16)).slice(-2);
+    return ('0' + Number.parseInt(d).toString(16)).slice(-2);
 }
 
 function rgbToHSL(bgra) {
@@ -159,7 +159,7 @@ function hslToRGB(hsla) {
 }
 
 function bgraToRaw(color) {
-    return parseInt(`0x${toHex(color.b)}${toHex(color.g)}${toHex(color.r)}${toHex(color.a * 255)}`, 16);
+    return Number.parseInt(`0x${toHex(color.b)}${toHex(color.g)}${toHex(color.r)}${toHex(color.a * 255)}`, 16);
 }
 
 function parseColor(color, targetFormat = 'hexa') {

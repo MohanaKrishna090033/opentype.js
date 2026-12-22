@@ -690,7 +690,7 @@ function parseNameTable(data, start, ltag) {
 function reverseDict(dict) {
     const result = {};
     for (let key in dict) {
-        result[dict[key]] = parseInt(key);
+        result[dict[key]] = Number.parseInt(key);
     }
 
     return result;
@@ -767,7 +767,7 @@ function makeNameTable(names, ltag) {
                 id = key;
             }
 
-            nameID = parseInt(id);
+            nameID = Number.parseInt(id);
 
             if (isNaN(nameID)) {
                 throw new Error('Name table entry "' + key + '" does not exist, see nameTableNames for complete list.');

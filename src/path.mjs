@@ -118,7 +118,7 @@ function createSVGParsingOptions(options) {
 function createSVGOutputOptions(options) {
     // accept number for backwards compatibility
     // and in that case set flipY to false
-    if (parseInt(options) === options) {
+    if (Number.parseInt(options) === options) {
         options = { decimalPlaces: options, flipY: false };
     }
     const defaultOptions = {

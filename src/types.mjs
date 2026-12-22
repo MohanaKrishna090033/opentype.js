@@ -781,7 +781,7 @@ encode.DICT = function(m) {
 
     for (let i = 0; i < length; i += 1) {
         // Object.keys() return string keys, but our keys are always numeric.
-        const k = parseInt(keys[i], 0);
+        const k = Number.parseInt(keys[i], 0);
         const v = m[k];
         // Value comes before the key.
         const enc1 = encode.OPERAND(v.value, v.type);

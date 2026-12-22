@@ -136,8 +136,8 @@ export class PaletteManager {
      * @returns 
      */
     setColor(index, colors, paletteIndex = 0) {
-        index = parseInt(index);
-        paletteIndex = parseInt(paletteIndex);
+        index = Number.parseInt(index);
+        paletteIndex = Number.parseInt(paletteIndex);
         let palettes = this.getAll('raw');
         let palette = palettes[paletteIndex];
         if (!palette) {
