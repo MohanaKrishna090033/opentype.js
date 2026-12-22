@@ -50,7 +50,7 @@ BoundingBox.prototype.addPoint = function(x, y) {
         }
     }
     if (typeof y === 'number') {
-        if (isNaN(this.y1) || isNaN(this.y2)) {
+        if (Number.isNaN(this.y1) || Number.isNaN(this.y2)) {
             this.y1 = y;
             this.y2 = y;
         }
