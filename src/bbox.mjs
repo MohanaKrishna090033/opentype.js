@@ -38,7 +38,7 @@ BoundingBox.prototype.isEmpty = function() {
  */
 BoundingBox.prototype.addPoint = function(x, y) {
     if (typeof x === 'number') {
-        if (isNaN(this.x1) || isNaN(this.x2)) {
+        if (Number.isNaN(Number(this.x1)) || Number.isNaN(Number(this.x2))) {
             this.x1 = x;
             this.x2 = x;
         }
